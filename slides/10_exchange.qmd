@@ -33,16 +33,16 @@ library(ggpubr)
 library(scales)
 ```
 
-# Measuring the yen
+# The yen and price competition
 
 ## A Japanese exporter's invoice
 
-The exchange rate is the price of one currency in another. A fall from **?150 to ?140 per US dollar** means the yen strengthens.
+The exchange rate is the price of one currency in another. A fall from **150 yen to 140 yen per US dollar** means the yen strengthens.
 
 A Japanese exporter invoices a US customer for **US$1,000**. How many yen does the exporter receive at each rate?
 
 ::: {.incremental}
-- At ?150 per dollar, the invoice converts to **?150,000**. At ?140, it converts to **?140,000**.
+- At 150 yen per dollar, the invoice converts to **150,000** yen. At 140 yen, it converts to **140,000** yen.
 - Did the Japanese product also become more expensive relative to a US product?
 :::
 
@@ -115,9 +115,9 @@ If the yen strengthens and US prices rise faster than Japanese prices, what happ
 ::: notes
 - The last row is the key point: if relative PPP holds, nominal appreciation just 
 compensates for higher foreign inflation, and competitiveness does not change.
-- Ask which effect is larger. Yen appreciation lowers $q$, while faster US inflation raises it. 
+- Yen appreciation lowers $q$, while faster US inflation raises it. 
 Japan's price competitiveness improves if $q$ rises.
-- Link to the next slides: a gap between inflation rates makes nominal and real exchange rates diverge. 
+- A gap between inflation rates makes nominal and real exchange rates diverge. 
 Japan's deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move.
 :::
 
@@ -167,8 +167,6 @@ as in the apple example.
 - See the [Bank of Japan's methodology](https://www.boj.or.jp/en/statistics/outline/exp/exrate02.htm).
 :::
 
-# Japan's price competitiveness
-
 ## The yen and Japan's productivity
 
 How could Japan remain price-competitive while the yen appreciated in real terms?
@@ -204,10 +202,9 @@ ggarrange(
 ```
 
 ::: notes
-- In 1973-95, compare yen appreciation with Japan's productivity growth. 
+- In 1973-95, yen appreciate but Japan's productivity grow strongly. 
 Productivity gains can help firms contain costs even when the yen strengthens.
-- In the later period, ask how lower inflation in Japan than abroad can contribute to real depreciation.
-- The charts motivate these explanations. They do not isolate the effect of either factor on trade.
+- In the later period, lower inflation in Japan than abroad contribute to real depreciation.
 :::
 
 ## Trade and overseas production
@@ -245,6 +242,12 @@ ggplot(plot_df[variable<=2024],
   theme_minimal(base_size = 12) +
   theme(legend.position = "bottom") 
 ```
+
+
+::: notes
+- When a currency depreciates, exports become cheaper for foreign buyers and imports become pricier at home, so the trade balance tends to improve. 
+- short run the balance can get worse before it gets better, because import and export contracts are already set and import bills rise in domestic currency (J-curve)
+:::
 
 # What moves the yen?
 
@@ -326,8 +329,8 @@ Intervention can still affect the mix of assets held by investors or signal futu
 - authorities sold yen when it was strong/appreciating and bought yen when it was weak/depreciating
 
 ::: notes
-- Plaza Accord (1985): selling dollars/buying yen
-- Louvre Accord (1987): buying dollars/selling yen
+- Plaza Accord (1985): selling dollars/buying yen to make the dollar cheaper, affecting Japan's export
+- Louvre Accord (1987): buying dollars/selling yen to stop the dollar from falling
 - 2003-04 interventions: selling yen
 :::
 

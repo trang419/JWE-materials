@@ -52,20 +52,8 @@ theme_update(legend.position = "bottom", legend.title = element_blank(),
 
 - Outward vs inward FDI
 - Identify barriers to inward FDI
-- Compare commercial and strategic investment logic against official development assistance (ODA)
+- ODA and FDI relationship
 
-## Key Concepts
-
-- Foreign Direct Investment (FDI)
-- Mergers & Acquisitions (M&A)
-- Multinational Enterprises (MNEs)
-
-## Roadmap
-
-- Concepts: FDI, M&A, MNEs
-- Trends: Japanese outward FDI to ASEAN, manufacturing and services
-- Barriers: what holds back inward FDI
-- Logic: commercial and strategic investment vs. ODA
 
 ## Overview: FDI and ODA
 ```{r}

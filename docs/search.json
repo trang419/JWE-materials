@@ -2489,7 +2489,7 @@
     "href": "index.html#weekly-structure",
     "title": "Japan in the World Economy",
     "section": "Weekly Structure",
-    "text": "Weekly Structure\nEach week includes:\n\nLecture (concepts, case studies)\n\nIn-class discussion (preparation required)\n\nMid-term and Final will be announced on Moodle\n\n\nLast updated: November 24, 2026"
+    "text": "Weekly Structure\nEach week includes:\n\nLecture (concepts, case studies)\n\nIn-class discussion (preparation required)\n\nMid-term and Final will be announced on Moodle\n\n\nLast updated: December 2, 2026"
   },
   {
     "objectID": "data/08 fdi/japan_outward_fdi_asean_2024_sources.html",
@@ -3826,14 +3826,14 @@
     "href": "slides/08_fdi.html",
     "title": "Foreign Direct Investment",
     "section": "",
-    "text": "Outward vs inward FDI\nIdentify barriers to inward FDI\nCompare commercial and strategic investment logic against official development assistance (ODA)"
+    "text": "Outward vs inward FDI\nIdentify barriers to inward FDI\nODA and FDI relationship"
   },
   {
     "objectID": "slides/08_fdi.html#objectives",
     "href": "slides/08_fdi.html#objectives",
     "title": "Foreign Direct Investment",
     "section": "",
-    "text": "Outward vs inward FDI\nIdentify barriers to inward FDI\nCompare commercial and strategic investment logic against official development assistance (ODA)"
+    "text": "Outward vs inward FDI\nIdentify barriers to inward FDI\nODA and FDI relationship"
   },
   {
     "objectID": "slides/08_fdi.html#key-concepts",
@@ -4127,7 +4127,7 @@
     "href": "slides/10_exchange-slides.html#a-japanese-exporters-invoice",
     "title": "Exchange Rate and Competitiveness",
     "section": "A Japanese exporter’s invoice",
-    "text": "A Japanese exporter’s invoice\nThe exchange rate is the price of one currency in another. A fall from ?150 to ?140 per US dollar means the yen strengthens.\nA Japanese exporter invoices a US customer for US$1,000. How many yen does the exporter receive at each rate?\n\nAt ?150 per dollar, the invoice converts to ?150,000. At ?140, it converts to ?140,000.\nDid the Japanese product also become more expensive relative to a US product?\n\n\n\nAssume the invoice stays fixed in dollars and the exporter converts the payment into yen."
+    "text": "A Japanese exporter’s invoice\nThe exchange rate is the price of one currency in another. A fall from 150 yen to 140 yen per US dollar means the yen strengthens.\nA Japanese exporter invoices a US customer for US$1,000. How many yen does the exporter receive at each rate?\n\nAt 150 yen per dollar, the invoice converts to 150,000 yen. At 140 yen, it converts to 140,000 yen.\nDid the Japanese product also become more expensive relative to a US product?\n\n\n\nAssume the invoice stays fixed in dollars and the exporter converts the payment into yen."
   },
   {
     "objectID": "slides/10_exchange-slides.html#the-yen-against-the-dollar-and-euro",
@@ -4148,7 +4148,7 @@
     "href": "slides/10_exchange-slides.html#ppp-an-apple-example",
     "title": "Exchange Rate and Competitiveness",
     "section": "PPP: an apple example",
-    "text": "PPP: an apple example\n\nAt ¥100 per US dollar, both apples cost ¥100. At parity, \\(q = 1\\) and the real exchange rate index is 100.\n\n\n\nScenario\nUS apple\nJapan apple\nYen per dollar\nReal rate index\n\n\n\n\nBase year\n$1\n¥100\n100\n100\n\n\nUS price doubles\n$2\n¥100\n100\n200\n\n\nJapan price doubles\n$1\n¥200\n100\n50\n\n\nBoth prices double\n$2\n¥200\n100\n100\n\n\nUS price doubles, yen strengthens\n$2\n¥100\n50\n100\n\n\n\nIf the yen strengthens and US prices rise faster than Japanese prices, what happens to Japan’s price competitiveness?\n\n\n\nThe last row is the key point: if relative PPP holds, nominal appreciation just compensates for higher foreign inflation, and competitiveness does not change.\nAsk which effect is larger. Yen appreciation lowers \\(q\\), while faster US inflation raises it. Japan’s price competitiveness improves if \\(q\\) rises.\nLink to the next slides: a gap between inflation rates makes nominal and real exchange rates diverge. Japan’s deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move."
+    "text": "PPP: an apple example\n\nAt ¥100 per US dollar, both apples cost ¥100. At parity, \\(q = 1\\) and the real exchange rate index is 100.\n\n\n\nScenario\nUS apple\nJapan apple\nYen per dollar\nReal rate index\n\n\n\n\nBase year\n$1\n¥100\n100\n100\n\n\nUS price doubles\n$2\n¥100\n100\n200\n\n\nJapan price doubles\n$1\n¥200\n100\n50\n\n\nBoth prices double\n$2\n¥200\n100\n100\n\n\nUS price doubles, yen strengthens\n$2\n¥100\n50\n100\n\n\n\nIf the yen strengthens and US prices rise faster than Japanese prices, what happens to Japan’s price competitiveness?\n\n\n\nThe last row is the key point: if relative PPP holds, nominal appreciation just compensates for higher foreign inflation, and competitiveness does not change.\nYen appreciation lowers \\(q\\), while faster US inflation raises it. Japan’s price competitiveness improves if \\(q\\) rises.\nA gap between inflation rates makes nominal and real exchange rates diverge. Japan’s deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move."
   },
   {
     "objectID": "slides/10_exchange-slides.html#nominal-vs-real-exchange-rate",
@@ -4169,7 +4169,7 @@
     "href": "slides/10_exchange-slides.html#the-yen-and-japans-productivity",
     "title": "Exchange Rate and Competitiveness",
     "section": "The yen and Japan’s productivity",
-    "text": "The yen and Japan’s productivity\nHow could Japan remain price-competitive while the yen appreciated in real terms?\n\n\n\nIn 1973-95, compare yen appreciation with Japan’s productivity growth. Productivity gains can help firms contain costs even when the yen strengthens.\nIn the later period, ask how lower inflation in Japan than abroad can contribute to real depreciation.\nThe charts motivate these explanations. They do not isolate the effect of either factor on trade."
+    "text": "The yen and Japan’s productivity\nHow could Japan remain price-competitive while the yen appreciated in real terms?\n\n\n\nIn 1973-95, yen appreciate but Japan’s productivity grow strongly. Productivity gains can help firms contain costs even when the yen strengthens.\nIn the later period, lower inflation in Japan than abroad contribute to real depreciation."
   },
   {
     "objectID": "slides/10_exchange-slides.html#trade-and-overseas-production",
@@ -4183,7 +4183,7 @@
     "href": "slides/10_exchange-slides.html#current-account-balances",
     "title": "Exchange Rate and Competitiveness",
     "section": "Current account balances",
-    "text": "Current account balances\nJapan, the US, and the euro area have different balances. What else would you need to explain them?"
+    "text": "Current account balances\nJapan, the US, and the euro area have different balances. What else would you need to explain them?\n\n\n\nWhen a currency depreciates, exports become cheaper for foreign buyers and imports become pricier at home, so the trade balance tends to improve.\nshort run the balance can get worse before it gets better, because import and export contracts are already set and import bills rise in domestic currency (J-curve)"
   },
   {
     "objectID": "slides/10_exchange-slides.html#bretton-woods-system",
@@ -4225,7 +4225,7 @@
     "href": "slides/10_exchange-slides.html#japanese-intervention",
     "title": "Exchange Rate and Competitiveness",
     "section": "Japanese Intervention",
-    "text": "Japanese Intervention\n\nIntervention frequency declined over time\nIntervention sizes spiked in 1978, 1987, 1989, and 2003–04\nyen-selling interventions were more common than yen-buying\nauthorities sold yen when it was strong/appreciating and bought yen when it was weak/depreciating\n\n\n\nPlaza Accord (1985): selling dollars/buying yen\nLouvre Accord (1987): buying dollars/selling yen\n2003-04 interventions: selling yen"
+    "text": "Japanese Intervention\n\nIntervention frequency declined over time\nIntervention sizes spiked in 1978, 1987, 1989, and 2003–04\nyen-selling interventions were more common than yen-buying\nauthorities sold yen when it was strong/appreciating and bought yen when it was weak/depreciating\n\n\n\nPlaza Accord (1985): selling dollars/buying yen to make the dollar cheaper, affecting Japan’s export\nLouvre Accord (1987): buying dollars/selling yen to stop the dollar from falling\n2003-04 interventions: selling yen"
   },
   {
     "objectID": "slides/10_exchange-slides.html#discussions",
@@ -4267,14 +4267,14 @@
     "href": "slides/10_exchange.html",
     "title": "Exchange Rate and Competitiveness",
     "section": "",
-    "text": "The exchange rate is the price of one currency in another. A fall from ?150 to ?140 per US dollar means the yen strengthens.\nA Japanese exporter invoices a US customer for US$1,000. How many yen does the exporter receive at each rate?\n\n\nAt ?150 per dollar, the invoice converts to ?150,000. At ?140, it converts to ?140,000.\nDid the Japanese product also become more expensive relative to a US product?\n\n\n\n\nAssume the invoice stays fixed in dollars and the exporter converts the payment into yen.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDuring 2000, the USD/JPY moved little, the yen appreciated against the euro: depreciation of the euro against both the dollar and yen.\n\n\n\n\n\n\n\\[ q_t = S_t \\times \\frac{P_{US,t}}{P_{JP,t}} \\]\n\n\n\\(S_t\\): nominal exchange rate, yen per dollar (USD/JPY)\n\\(q_t\\): price of US goods relative to Japanese goods, both in yen\nAbsolute PPP: \\(q = 1\\). The same basket costs the same in both countries.\nRelative PPP: \\(q\\) stays constant as changes in \\(S\\) offset the inflation gap.\nA higher \\(q\\) means a weaker yen in real terms and cheaper Japanese goods relative to US goods.\n\n\n\n\n\nTo express the real exchange rate as an index, divide \\(q_t\\) by its base-year value and multiply by 100. In the apple example, \\(q = 1\\) in the base year, so the index starts at 100.\n\n\n\n\n\n\nAt ¥100 per US dollar, both apples cost ¥100. At parity, \\(q = 1\\) and the real exchange rate index is 100.\n\n\n\nScenario\nUS apple\nJapan apple\nYen per dollar\nReal rate index\n\n\n\n\nBase year\n$1\n¥100\n100\n100\n\n\nUS price doubles\n$2\n¥100\n100\n200\n\n\nJapan price doubles\n$1\n¥200\n100\n50\n\n\nBoth prices double\n$2\n¥200\n100\n100\n\n\nUS price doubles, yen strengthens\n$2\n¥100\n50\n100\n\n\n\nIf the yen strengthens and US prices rise faster than Japanese prices, what happens to Japan’s price competitiveness?\n\n\n\nThe last row is the key point: if relative PPP holds, nominal appreciation just compensates for higher foreign inflation, and competitiveness does not change.\nAsk which effect is larger. Yen appreciation lowers \\(q\\), while faster US inflation raises it. Japan’s price competitiveness improves if \\(q\\) rises.\nLink to the next slides: a gap between inflation rates makes nominal and real exchange rates diverge. Japan’s deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhen US prices rise faster than Japanese prices, the real rate rises relative to the nominal rate, as in the apple example.\n\n\n\n\n\n\nNEER combines the yen’s bilateral exchange rates using trade weights.\nREER adjusts for prices in Japan and its trading partners before combining the rates.\nBoth are trade-weighted geometric averages expressed as indices.\n\n\n\nSee the Bank of Japan’s methodology."
+    "text": "The exchange rate is the price of one currency in another. A fall from 150 yen to 140 yen per US dollar means the yen strengthens.\nA Japanese exporter invoices a US customer for US$1,000. How many yen does the exporter receive at each rate?\n\n\nAt 150 yen per dollar, the invoice converts to 150,000 yen. At 140 yen, it converts to 140,000 yen.\nDid the Japanese product also become more expensive relative to a US product?\n\n\n\n\nAssume the invoice stays fixed in dollars and the exporter converts the payment into yen.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDuring 2000, the USD/JPY moved little, the yen appreciated against the euro: depreciation of the euro against both the dollar and yen.\n\n\n\n\n\n\n\\[ q_t = S_t \\times \\frac{P_{US,t}}{P_{JP,t}} \\]\n\n\n\\(S_t\\): nominal exchange rate, yen per dollar (USD/JPY)\n\\(q_t\\): price of US goods relative to Japanese goods, both in yen\nAbsolute PPP: \\(q = 1\\). The same basket costs the same in both countries.\nRelative PPP: \\(q\\) stays constant as changes in \\(S\\) offset the inflation gap.\nA higher \\(q\\) means a weaker yen in real terms and cheaper Japanese goods relative to US goods.\n\n\n\n\n\nTo express the real exchange rate as an index, divide \\(q_t\\) by its base-year value and multiply by 100. In the apple example, \\(q = 1\\) in the base year, so the index starts at 100.\n\n\n\n\n\n\nAt ¥100 per US dollar, both apples cost ¥100. At parity, \\(q = 1\\) and the real exchange rate index is 100.\n\n\n\nScenario\nUS apple\nJapan apple\nYen per dollar\nReal rate index\n\n\n\n\nBase year\n$1\n¥100\n100\n100\n\n\nUS price doubles\n$2\n¥100\n100\n200\n\n\nJapan price doubles\n$1\n¥200\n100\n50\n\n\nBoth prices double\n$2\n¥200\n100\n100\n\n\nUS price doubles, yen strengthens\n$2\n¥100\n50\n100\n\n\n\nIf the yen strengthens and US prices rise faster than Japanese prices, what happens to Japan’s price competitiveness?\n\n\n\nThe last row is the key point: if relative PPP holds, nominal appreciation just compensates for higher foreign inflation, and competitiveness does not change.\nYen appreciation lowers \\(q\\), while faster US inflation raises it. Japan’s price competitiveness improves if \\(q\\) rises.\nA gap between inflation rates makes nominal and real exchange rates diverge. Japan’s deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhen US prices rise faster than Japanese prices, the real rate rises relative to the nominal rate, as in the apple example.\n\n\n\n\n\n\nNEER combines the yen’s bilateral exchange rates using trade weights.\nREER adjusts for prices in Japan and its trading partners before combining the rates.\nBoth are trade-weighted geometric averages expressed as indices.\n\n\n\nSee the Bank of Japan’s methodology.\n\n\n\n\n\nHow could Japan remain price-competitive while the yen appreciated in real terms?\n\n\n\n\n\n\n\n\n\n\n\nIn 1973-95, yen appreciate but Japan’s productivity grow strongly. Productivity gains can help firms contain costs even when the yen strengthens.\nIn the later period, lower inflation in Japan than abroad contribute to real depreciation.\n\n\n\n\n\n\neffects on trade through the relative price of goods\n\n2000s~: yen exchange rate as important factor for Japan’s competitiveness (Ito and Shimizu, 2015)\n\neffects on foreign direct investment\n\nreallocate production from Japan to Asia due to yen appreciation (Golderg and Klein, 1996)\n\n\n\n\n\nJapan, the US, and the euro area have different balances. What else would you need to explain them?\n\n\n\n\n\n\n\n\n\n\n\nWhen a currency depreciates, exports become cheaper for foreign buyers and imports become pricier at home, so the trade balance tends to improve.\nshort run the balance can get worse before it gets better, because import and export contracts are already set and import bills rise in domestic currency (J-curve)"
   },
   {
     "objectID": "slides/10_exchange.html#a-japanese-exporters-invoice",
     "href": "slides/10_exchange.html#a-japanese-exporters-invoice",
     "title": "Exchange Rate and Competitiveness",
     "section": "",
-    "text": "The exchange rate is the price of one currency in another. A fall from ?150 to ?140 per US dollar means the yen strengthens.\nA Japanese exporter invoices a US customer for US$1,000. How many yen does the exporter receive at each rate?\n\n\nAt ?150 per dollar, the invoice converts to ?150,000. At ?140, it converts to ?140,000.\nDid the Japanese product also become more expensive relative to a US product?\n\n\n\n\nAssume the invoice stays fixed in dollars and the exporter converts the payment into yen."
+    "text": "The exchange rate is the price of one currency in another. A fall from 150 yen to 140 yen per US dollar means the yen strengthens.\nA Japanese exporter invoices a US customer for US$1,000. How many yen does the exporter receive at each rate?\n\n\nAt 150 yen per dollar, the invoice converts to 150,000 yen. At 140 yen, it converts to 140,000 yen.\nDid the Japanese product also become more expensive relative to a US product?\n\n\n\n\nAssume the invoice stays fixed in dollars and the exporter converts the payment into yen."
   },
   {
     "objectID": "slides/10_exchange.html#the-yen-against-the-dollar-and-euro",
@@ -4295,7 +4295,7 @@
     "href": "slides/10_exchange.html#ppp-an-apple-example",
     "title": "Exchange Rate and Competitiveness",
     "section": "",
-    "text": "At ¥100 per US dollar, both apples cost ¥100. At parity, \\(q = 1\\) and the real exchange rate index is 100.\n\n\n\nScenario\nUS apple\nJapan apple\nYen per dollar\nReal rate index\n\n\n\n\nBase year\n$1\n¥100\n100\n100\n\n\nUS price doubles\n$2\n¥100\n100\n200\n\n\nJapan price doubles\n$1\n¥200\n100\n50\n\n\nBoth prices double\n$2\n¥200\n100\n100\n\n\nUS price doubles, yen strengthens\n$2\n¥100\n50\n100\n\n\n\nIf the yen strengthens and US prices rise faster than Japanese prices, what happens to Japan’s price competitiveness?\n\n\n\nThe last row is the key point: if relative PPP holds, nominal appreciation just compensates for higher foreign inflation, and competitiveness does not change.\nAsk which effect is larger. Yen appreciation lowers \\(q\\), while faster US inflation raises it. Japan’s price competitiveness improves if \\(q\\) rises.\nLink to the next slides: a gap between inflation rates makes nominal and real exchange rates diverge. Japan’s deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move."
+    "text": "At ¥100 per US dollar, both apples cost ¥100. At parity, \\(q = 1\\) and the real exchange rate index is 100.\n\n\n\nScenario\nUS apple\nJapan apple\nYen per dollar\nReal rate index\n\n\n\n\nBase year\n$1\n¥100\n100\n100\n\n\nUS price doubles\n$2\n¥100\n100\n200\n\n\nJapan price doubles\n$1\n¥200\n100\n50\n\n\nBoth prices double\n$2\n¥200\n100\n100\n\n\nUS price doubles, yen strengthens\n$2\n¥100\n50\n100\n\n\n\nIf the yen strengthens and US prices rise faster than Japanese prices, what happens to Japan’s price competitiveness?\n\n\n\nThe last row is the key point: if relative PPP holds, nominal appreciation just compensates for higher foreign inflation, and competitiveness does not change.\nYen appreciation lowers \\(q\\), while faster US inflation raises it. Japan’s price competitiveness improves if \\(q\\) rises.\nA gap between inflation rates makes nominal and real exchange rates diverge. Japan’s deflation since the 1990s pushed the real rate to depreciate even when the nominal rate did not move."
   },
   {
     "objectID": "slides/10_exchange.html#nominal-vs-real-exchange-rate",
@@ -4315,22 +4315,22 @@
     "objectID": "slides/10_exchange.html#the-yen-and-japans-productivity",
     "href": "slides/10_exchange.html#the-yen-and-japans-productivity",
     "title": "Exchange Rate and Competitiveness",
-    "section": "The yen and Japan’s productivity",
-    "text": "The yen and Japan’s productivity\nHow could Japan remain price-competitive while the yen appreciated in real terms?\n\n\n\n\n\n\n\n\n\n\n\nIn 1973-95, compare yen appreciation with Japan’s productivity growth. Productivity gains can help firms contain costs even when the yen strengthens.\nIn the later period, ask how lower inflation in Japan than abroad can contribute to real depreciation.\nThe charts motivate these explanations. They do not isolate the effect of either factor on trade."
+    "section": "",
+    "text": "How could Japan remain price-competitive while the yen appreciated in real terms?\n\n\n\n\n\n\n\n\n\n\n\nIn 1973-95, yen appreciate but Japan’s productivity grow strongly. Productivity gains can help firms contain costs even when the yen strengthens.\nIn the later period, lower inflation in Japan than abroad contribute to real depreciation."
   },
   {
     "objectID": "slides/10_exchange.html#trade-and-overseas-production",
     "href": "slides/10_exchange.html#trade-and-overseas-production",
     "title": "Exchange Rate and Competitiveness",
-    "section": "Trade and overseas production",
-    "text": "Trade and overseas production\n\neffects on trade through the relative price of goods\n\n2000s~: yen exchange rate as important factor for Japan’s competitiveness (Ito and Shimizu, 2015)\n\neffects on foreign direct investment\n\nreallocate production from Japan to Asia due to yen appreciation (Golderg and Klein, 1996)"
+    "section": "",
+    "text": "effects on trade through the relative price of goods\n\n2000s~: yen exchange rate as important factor for Japan’s competitiveness (Ito and Shimizu, 2015)\n\neffects on foreign direct investment\n\nreallocate production from Japan to Asia due to yen appreciation (Golderg and Klein, 1996)"
   },
   {
     "objectID": "slides/10_exchange.html#current-account-balances",
     "href": "slides/10_exchange.html#current-account-balances",
     "title": "Exchange Rate and Competitiveness",
-    "section": "Current account balances",
-    "text": "Current account balances\nJapan, the US, and the euro area have different balances. What else would you need to explain them?"
+    "section": "",
+    "text": "Japan, the US, and the euro area have different balances. What else would you need to explain them?\n\n\n\n\n\n\n\n\n\n\n\nWhen a currency depreciates, exports become cheaper for foreign buyers and imports become pricier at home, so the trade balance tends to improve.\nshort run the balance can get worse before it gets better, because import and export contracts are already set and import bills rise in domestic currency (J-curve)"
   },
   {
     "objectID": "slides/10_exchange.html#bretton-woods-system",
@@ -4372,7 +4372,7 @@
     "href": "slides/10_exchange.html#japanese-intervention",
     "title": "Exchange Rate and Competitiveness",
     "section": "Japanese Intervention",
-    "text": "Japanese Intervention\n\nIntervention frequency declined over time\nIntervention sizes spiked in 1978, 1987, 1989, and 2003–04\nyen-selling interventions were more common than yen-buying\nauthorities sold yen when it was strong/appreciating and bought yen when it was weak/depreciating\n\n\n\nPlaza Accord (1985): selling dollars/buying yen\nLouvre Accord (1987): buying dollars/selling yen\n2003-04 interventions: selling yen"
+    "text": "Japanese Intervention\n\nIntervention frequency declined over time\nIntervention sizes spiked in 1978, 1987, 1989, and 2003–04\nyen-selling interventions were more common than yen-buying\nauthorities sold yen when it was strong/appreciating and bought yen when it was weak/depreciating\n\n\n\nPlaza Accord (1985): selling dollars/buying yen to make the dollar cheaper, affecting Japan’s export\nLouvre Accord (1987): buying dollars/selling yen to stop the dollar from falling\n2003-04 interventions: selling yen"
   },
   {
     "objectID": "slides/10_exchange.html#discussions",
