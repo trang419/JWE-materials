@@ -33,7 +33,10 @@ library(ggpubr)
 library(scales)
 ```
 
-# Japan's changing population
+# Introduction 
+- Japan's changing population
+- Economic effects
+- Policy responses
 
 ## Japan's demographic challenge
 
@@ -163,8 +166,6 @@ ggplot(age, aes(x = date, y = value,
 The number of actual workers and pension recipients depends on employment and eligibility.
 :::
 
-# Economic effects
-
 ## How aging affects the economy
 
 - **Growth.** A smaller workforce can slow total GDP growth. Higher output per worker or higher employment can still raise real GDP per person.
@@ -265,7 +266,7 @@ ggplot(saving, aes(x = date, y = value,
 
 ::: notes
 - high growth rate is more likely to increase aggregate saving,
-constraint on borrowing for the very young increase saving rate (unexpected future growth)
+- constraint on borrowing for the very young increase saving rate (unexpected future growth)
 - Underdeveloped Social Security System (Japan after 1973,
 theoretically sound but not confirmed empirically)
 - High cost of housing, down payment (impact not large)
@@ -386,7 +387,6 @@ ggplot() +
 
 ```
 
-# Policy responses
 
 ## What can policy change?
 
@@ -401,7 +401,7 @@ ggplot() +
 ::: notes
 - Some policies work through more than one channel.
 For example, higher employment can expand the contribution base if additional jobs are covered by the pension system.
-- Discuss the trade-offs of changing benefits, contributions, or public funding.
+- There are trade-offs of changing benefits, contributions, or public funding.
 Reserve drawdowns can help cover a financing gap for a time.
 :::
 
@@ -513,12 +513,9 @@ ggplot() +
 ```
 
 ::: notes
-- Have students compare the direction of the association across years.
 - Country comparisons alone cannot establish whether participation causes fertility to change.
-Childcare access, parental leave, and work schedules can affect both.
+- Childcare access, parental leave, and work schedules can affect both.
 :::
-
-# ICT and productivity
 
 ## Can technology help when workers are scarce?
 
@@ -536,10 +533,7 @@ If hours worked fall by 10%, how much must output per hour rise to keep total ou
 
 ## How does Japan's ICT investment compare?
 
-Compare Japan, Germany, and the United States in 2023. What else would we need to know to assess productivity?
-
 ```{r}
-#| label: fig-ict-investment-share
 ict = fread("../data/11 aging/ICT_share.csv")
 countries = c("Japan", "Germany", "United States")
 ict = ict[Country %in% countries & Year <= 2023 & !is.na(share_ICT)]
@@ -552,7 +546,7 @@ ggplot(ict, aes(Year, share_ICT, colour = Country, linetype = Country)) +
   scale_y_continuous(labels = label_percent(scale = 1)) +
   labs(x = NULL, y = "Reported ICT investment share",
        colour = NULL, linetype = NULL,
-       caption = "Source: OECD series supplied with course materials") +
+       caption = "Source: OECD") +
   theme_minimal(base_size = 13) +
   theme(legend.position = "top")
 ```
@@ -560,8 +554,6 @@ ggplot(ict, aes(Year, share_ICT, colour = Country, linetype = Country)) +
 ::: notes
 - ICT stands for information and communication technology.
 - In the supplied series for 2023, Japan was at 4.0%, Germany at 1.5%, and the United States at 4.3%.
-- The CSV records the reported share without identifying the original OECD series code or denominator. Confirm the denominator before comparing this chart with other ICT investment measures.
-- To assess productivity, compare output per hour and examine how firms actually use ICT.
 :::
 
 ## Historical productivity growth by sector
@@ -569,7 +561,6 @@ ggplot(ict, aes(Year, share_ICT, colour = Country, linetype = Country)) +
 ![Annual total factor productivity growth across sectors and countries, 1980–2008. Source: Fukao et al. (2016), Figure 1.](image/Fukao_TFP.png){width=90%}
 
 ::: notes
-- Compare Japan's ICT goods and services panel with the distribution panel. The panels use different vertical scales.
 - Fukao and colleagues find that larger Japanese firms tend to use ICT more intensively. They discuss access to expertise and service providers, financing constraints, and ICT literacy as possible barriers for smaller firms.
 :::
 
@@ -584,9 +575,8 @@ ggplot(ict, aes(Year, share_ICT, colour = Country, linetype = Country)) +
 
 ## Discussion
 
-**As Japan's working-age population shrinks, would you prioritize increasing employment, raising output per worker, or combining the two?**
+- As Japan's workforce shrinks, which is the most realistic way to sustain growth: admitting more foreign workers, investing abroad and living off the returns, or automating domestically? Explain what each choice would mean for the current account and the yen.
 
-Explain how your choice would affect **living standards** and **pension financing**.
 
 ::: notes
 - Higher employment can widen the contribution base when additional jobs are covered.
