@@ -528,7 +528,7 @@ If hours worked fall by 10%, how much must output per hour rise to keep total ou
 :::
 
 ::: notes
-- This is an illustration of the productivity gain needed to offset fewer hours. Ask students what might help firms achieve such a gain.
+- This is an illustration of the productivity gain needed to offset fewer hours. What might help firms achieve such a gain.
 :::
 
 ## How does Japan's ICT investment compare?
